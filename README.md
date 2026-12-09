@@ -3,6 +3,8 @@
 This sample deploys a Python Azure Function and its storage account to a Linux
 Consumption plan. The Bicep parameter files select the `dev`, `uat`, or `prod`
 environment. Resource names are generated from the resource group and environment.
+Linux Consumption [retires on September 30, 2028](https://learn.microsoft.com/azure/azure-functions/consumption-plan);
+use Flex Consumption for a longer-lived deployment.
 
 ## Prerequisites
 
