@@ -31,7 +31,7 @@ resource functionApp 'Microsoft.Web/sites@2023-12-01' = {
     httpsOnly: true
     siteConfig: {
       minTlsVersion: '1.2'
-      linuxFxVersion: 'Python|3.11'
+      linuxFxVersion: 'Node|22'
       appSettings: [
         {
           name: 'AzureWebJobsStorage'
@@ -43,7 +43,7 @@ resource functionApp 'Microsoft.Web/sites@2023-12-01' = {
         }
         {
           name: 'FUNCTIONS_WORKER_RUNTIME'
-          value: 'python'
+          value: 'node'
         }
       ]
     }

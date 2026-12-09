@@ -22,6 +22,14 @@ jobs:
     environment: ${{ inputs.environment }}
     steps:
       - uses: actions/checkout@v4.2.2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test function app
+        working-directory: src/MyFunctionApp
+        run: |
+          npm install
+          npm test
       - uses: azure/login@v2.3.0
         with:
           client-id: ${{ secrets.AZURE_CLIENT_ID }}
@@ -32,5 +40,6 @@ jobs:
         with:
           app-name: ${{ vars.AZURE_FUNCTIONAPP_NAME }}
           package: src/MyFunctionApp
+          respect-funcignore: true
           scm-do-build-during-deployment: true
           enable-oryx-build: true

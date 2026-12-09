@@ -1,0 +1,16 @@
+{
+  "name": "bicep-hello-function",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "start": "func start",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@azure/functions": "4.16.1"
+  }
+}
